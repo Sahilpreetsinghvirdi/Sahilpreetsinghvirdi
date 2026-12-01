@@ -32,14 +32,24 @@ Building systems that **work in reality**. Physics + simulation + AI, from orbit
 
 ## Current Projects
 
-**🤖 JARVIS** - Goal-based Windows agent learning UI automation  
-**🌍 Earth-Moon Optimization** - Fuel-time-accuracy Pareto frontier search
+**🤖 [JARVIS](https://github.com/Sahilpreetsinghvirdi/JARVIS)** - A terminal-based agent in TypeScript: plans a bounded task, asks permission before acting, runs computer and application actions, verifies the result, keeps an audit trail  
+**🌐 [Portfolio Site](https://sahilvirdi.vercel.app)** - My own codebase: Next.js 16, GSAP animation, and a music player built from scratch - 205 local tracks, a draggable cover dial with momentum, a Web Audio graph
 
 ---
 
 ## Projects
 
-Coming soon! Check my [repositories](https://github.com/Sahilpreetsinghvirdi) for detailed projects.
+| | | |
+|---|---|---|
+| **🌍 [Earth-Moon Orbital](https://github.com/Sahilpreetsinghvirdi/Earth-Moon-Orbital)** | **🤖 [AI NPC Simulation](https://github.com/Sahilpreetsinghvirdi/AI-NPC-simulation-with-finite-state-machine-architecture)** | **🕳️ [Black Hole Ray Tracer](https://github.com/Sahilpreetsinghvirdi/Black-hole-Matlab)** |
+| Monte Carlo launch-to-Moon study in MATLAB - randomized guidance and insertion burns, Earth and Moon gravity with drag, every trial graded, best trajectory replayed at full resolution. | C++20 NPC sandbox - police pursuit on a state machine, with a PPO training pipeline on top: trajectory buffers, GAE, persistent checkpoints. | Ray tracer for a binary black-hole system - null geodesics, gravitational lensing, accretion-disk emission, cached playback of full renders. |
+
+| | |
+|---|---|
+| **🚗 [4WD Autonomous Car](https://github.com/Sahilpreetsinghvirdi/4WD-Automatic-Car)** | **📈 [Stock Exchange](https://github.com/Sahilpreetsinghvirdi/Stock-Exchange)** |
+| Arduino Mega robot: multi-directional ultrasonic detection, path selection, automatic reversing, LCD feedback - built and tested on hardware. | Browser paper-trading dashboard: a market ticking every five seconds, portfolio and P&L, custom markets - no backend, every account and price series in localStorage. |
+
+The full archive - 17 projects, from cognitive radar to PCB design - lives on the [portfolio site](https://sahilvirdi.vercel.app).
 
 ---
 
